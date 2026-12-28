@@ -1,0 +1,10 @@
+Research-TempoPFN
+
+This repository calls or includes code adapted from the following projects.
+
+TempoPFN (https://github.com/automl/TempoPFN), Apache License 2.0
+   Cloned separately and imported by Scripts/src/model/ and Scripts/demo.py.
+
+flash-linear-attention (https://github.com/fla-org/flash-linear-attention), MIT License
+   Scripts/src/model/cpu_backend.py replaces its Triton kernels and calls its
+   reference implementation, naive_recurrent_gated_delta_product.

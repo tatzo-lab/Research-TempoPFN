@@ -1,0 +1,16 @@
+# Experiment dependencies (CPU only, Linux).
+# torch is the CPU wheel: pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+# The CPU wheel does not pull in triton, which flash-linear-attention imports, so it is listed here.
+torch==2.15.0
+triton==3.9.0
+numpy==2.5.4
+scipy==1.18.1
+pandas==2.3.3
+matplotlib==3.11.2
+pyyaml==6.0.3
+einops==0.8.2
+gluonts==0.17.0
+huggingface-hub==2.4.0
+flash-linear-attention==0.6.0
+pydantic==2.14.2
+pytest==9.2.0
