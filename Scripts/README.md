@@ -1,6 +1,6 @@
 # Scripts
 
-TempoPFN (NeurIPS 2026) をCPUで動かすための実験コードです。実測値と考察は記事側（[../docs/TempoPFN.md](../docs/TempoPFN.md)）にあります。
+TempoPFN (NeurIPS 2026) をCPUで動かすための実験コードです。実測値は記事側（[../docs/TempoPFN.md](../docs/TempoPFN.md)）にあります。
 
 ## 環境構築
 
